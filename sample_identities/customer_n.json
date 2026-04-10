@@ -1,0 +1,18 @@
+{
+    "display_name": "Umbrella Corporation (org 2000004)",
+    "user_id": "wesker@umbrella-bio.io",
+    "reference": "Resident Evil",
+    "identity": {
+        "org_id": "2000004",
+        "type": "System",
+        "auth_type": "cert-auth",
+        "system": {
+            "cn": "d7dfbd2a-4ec6-4aaa-8189-b87f174fb5e6",
+            "cert_type": "system"
+        },
+        "internal": {
+            "org_id": "2000004",
+            "auth_time": 6300
+        }
+    }
+}

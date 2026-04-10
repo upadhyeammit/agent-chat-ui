@@ -1,0 +1,18 @@
+{
+    "display_name": "Omni Consumer Products (org 2000007)",
+    "user_id": "murphy@ocp-detroit.io",
+    "reference": "RoboCop",
+    "identity": {
+        "org_id": "2000007",
+        "type": "System",
+        "auth_type": "cert-auth",
+        "system": {
+            "cn": "2ada200b-31d6-4e2c-82e3-62d7be73b019",
+            "cert_type": "system"
+        },
+        "internal": {
+            "org_id": "2000007",
+            "auth_time": 6300
+        }
+    }
+}

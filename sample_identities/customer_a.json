@@ -1,0 +1,15 @@
+{
+    "display_name": "SkyNet Industries (org 3340851)",
+    "user_id": "admin@skynet-industries.io",
+    "reference": "Terminator",
+    "identity": {
+        "org_id": "3340851",
+        "type": "System",
+        "auth_type": "cert-auth",
+        "system": {
+            "cn": "1b36b20f-7fa0-4454-a6d2-008294e06378",
+            "cert_type": "system"
+        },
+        "internal": {"org_id": "3340851", "auth_time": 6300}
+    }
+}

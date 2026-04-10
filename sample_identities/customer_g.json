@@ -1,0 +1,15 @@
+{
+    "display_name": "Westworld Dynamics (org 9905417)",
+    "user_id": "host@westworld-dynamics.io",
+    "reference": "Westworld",
+    "identity": {
+        "org_id": "9905417",
+        "type": "System",
+        "auth_type": "cert-auth",
+        "system": {
+            "cn": "b8dce67e-a05d-4b12-ed76-6d29b5e8ac94",
+            "cert_type": "system"
+        },
+        "internal": {"org_id": "9905417", "auth_time": 6300}
+    }
+}

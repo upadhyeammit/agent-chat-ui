@@ -1,0 +1,15 @@
+{
+    "display_name": "HAL 9000 Consulting (org 4450962)",
+    "user_id": "dave@hal9000-consulting.io",
+    "reference": "2001: A Space Odyssey",
+    "identity": {
+        "org_id": "4450962",
+        "type": "System",
+        "auth_type": "cert-auth",
+        "system": {
+            "cn": "a2c7e91d-3b48-4f6a-9e05-17d3a8c2f651",
+            "cert_type": "system"
+        },
+        "internal": {"org_id": "4450962", "auth_time": 6300}
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "display_name": "Oscorp Industries (org 2000008)",
+    "user_id": "osborn@oscorp.io",
+    "reference": "Spider-Man",
+    "identity": {
+        "org_id": "2000008",
+        "type": "System",
+        "auth_type": "cert-auth",
+        "system": {
+            "cn": "86fe86f0-e749-4782-81c0-13213ff36fe7",
+            "cert_type": "system"
+        },
+        "internal": {
+            "org_id": "2000008",
+            "auth_time": 6300
+        }
+    }
+}

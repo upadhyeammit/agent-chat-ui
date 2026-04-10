@@ -1,0 +1,18 @@
+{
+    "display_name": "Vought International (org 2000012)",
+    "user_id": "homelander@vought-hero.io",
+    "reference": "The Boys",
+    "identity": {
+        "org_id": "2000012",
+        "type": "System",
+        "auth_type": "cert-auth",
+        "system": {
+            "cn": "f3813138-d8fe-4b76-b841-f347e8baa1a8",
+            "cert_type": "system"
+        },
+        "internal": {
+            "org_id": "2000012",
+            "auth_time": 6300
+        }
+    }
+}

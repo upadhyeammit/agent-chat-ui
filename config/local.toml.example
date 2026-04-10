@@ -1,0 +1,30 @@
+# Copy to local.toml (gitignored) to override ros_ocp.toml without editing the committed file.
+#
+# Default base config path (fixed in ui_config.py): config/ros_ocp.toml
+#
+# Example:
+#
+# [agent]
+# stream_url = "http://127.0.0.1:8010/api/v1/stream"
+#
+# [identity]
+# file_payload_key = "principal"
+# token_envelope_key = "principal"
+#
+# [tool_plots.json]
+# group_block_key = "analysis"
+# terms_map_key = "windows"
+#
+# [features]
+# tool_result_charts = false   # plain chat, no structured tool charts
+#
+# [ui]
+# page_title = "My Assistant"
+#
+# Neutral tool JSON (no alternate list path):
+# [tool_plots.json]
+# alternate_list_key = ""
+#
+# Always show CPU + memory charts (ignore user phrasing):
+# [tool_plots.resource_filter]
+# mode = "both"

@@ -1,0 +1,18 @@
+{
+    "display_name": "Imperial Navy Logistics (org 2000014)",
+    "user_id": "admiral@imperial-navy.io",
+    "reference": "Star Wars",
+    "identity": {
+        "org_id": "2000014",
+        "type": "System",
+        "auth_type": "cert-auth",
+        "system": {
+            "cn": "91066b60-a8a8-4ef9-9ac6-2a9a5ce629eb",
+            "cert_type": "system"
+        },
+        "internal": {
+            "org_id": "2000014",
+            "auth_time": 6300
+        }
+    }
+}

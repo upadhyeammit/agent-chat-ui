@@ -1,0 +1,102 @@
+# Profile: Resource Optimization / OpenShift — wire UI copy + tool JSON shape for this agent.
+# For a domain-neutral UI, replace this file or override with config/local.toml.
+
+[agent]
+stream_url = "http://localhost:8010/api/v1/stream"
+
+[identity]
+identities_dir = "sample_identities"
+stale_timeout_seconds = 120
+# JSON shape per file: sibling display fields + nested payload (ROS / Insights-style).
+file_payload_key = "identity"
+token_envelope_key = "identity"
+display_name_key = "display_name"
+user_id_key = "user_id"
+reference_key = "reference"
+
+[features]
+# Append matplotlib charts when tool JSON matches [tool_plots.json] (CPU/memory series).
+# Legacy alias: recommendation_charts (still honored if this key is omitted).
+tool_result_charts = true
+
+[ui]
+page_title = "ROS OCP AI Assistant"
+header_markdown = "## ROS OCP Recommendation Assistant"
+try_asking_label = "**Try asking:**"
+status_please_login = "*Please select an identity and click Login to start.*"
+status_select_identity = "*Please select an identity from the dropdown.*"
+status_identity_not_found = "*Identity not found. Refresh and try again.*"
+status_claimed = "*That identity was just claimed by someone else. Refresh and pick another.*"
+status_logged_out = "*Logged out. Select an identity to start.*"
+chat_placeholder_disabled = "Select an identity first..."
+chat_placeholder_enabled = "Ask about your OpenShift recommendations..."
+logged_in_prefix = "**Logged in as:** {display}"
+ref_suffix = "  — *from {reference}*"
+connection_error = "Cannot connect to agent at {url}. Is it running?"
+login_first = "Please login first."
+no_response = "No response received from server."
+dropdown_label = "Select identity"
+thinking_placeholder = "Thinking…"
+
+button_login = "Login"
+button_logout = "Log out"
+button_refresh = "Refresh list"
+button_send = "Send"
+button_new_chat = "New chat"
+
+[charts]
+cpu_title = "CPU usage — {label}  ({n_points} data points)"
+memory_title = "Memory usage — {label}  ({n_points} data points)"
+cpu_fallback_unit = "millicores"
+memory_fallback_unit = "MiB"
+cpu_color = "#5DADE2"
+memory_color = "#58D68D"
+cpu_value_format = "%.1f"
+memory_value_format = "%.0f"
+legend_box = "Box: Q1 to Q3 (middle 50% of usage)"
+legend_median = "Red line: Median usage"
+legend_whiskers = "Whiskers: Min to Max observed"
+
+[term_labels]
+short_term = "Short-term (24h)"
+medium_term = "Medium-term (7d)"
+long_term = "Long-term (15d)"
+
+[examples]
+prompts = [
+    "List my recommendations",
+    "Show details for all recommendations",
+    "Explain cost vs performance engines",
+    "What does notification code 323004 mean?",
+    "What is a short-term recommendation?",
+    "How does Kruize generate recommendations?",
+]
+
+# ---------------------------------------------------------------------------
+# Tool result JSON → box plots (generic layout; values below match ROS MCP tools)
+# ---------------------------------------------------------------------------
+[tool_plots.json]
+# Neutral names; values below match ROS MCP tool JSON. Legacy keys
+# recommendations_root_key / recommendation_terms_key still work in overrides.
+group_block_key = "recommendations"
+terms_map_key = "recommendation_terms"
+plots_key = "plots"
+plots_data_key = "plots_data"
+datapoints_key = "datapoints"
+container_key = "container"
+# Also walk root["data"] as a list of per-workload objects (same inner shape).
+alternate_list_key = "data"
+series_cpu_key = "cpuUsage"
+series_memory_key = "memoryUsage"
+
+[tool_plots.stats]
+median = "median"
+q1 = "q1"
+q3 = "q3"
+min_key = "min"
+max_key = "max"
+format_key = "format"
+
+# "heuristic" = cpu/memory-only charts from user phrasing; "both" = always show both series.
+[tool_plots.resource_filter]
+mode = "heuristic"

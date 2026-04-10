@@ -1,0 +1,15 @@
+{
+    "display_name": "WOPR Gaming (org 1127639)",
+    "user_id": "joshua@wopr-gaming.io",
+    "reference": "WarGames",
+    "identity": {
+        "org_id": "1127639",
+        "type": "System",
+        "auth_type": "cert-auth",
+        "system": {
+            "cn": "da0e0890-c27f-4d34-af98-8f4bd7a0ceb6",
+            "cert_type": "system"
+        },
+        "internal": {"org_id": "1127639", "auth_time": 6300}
+    }
+}

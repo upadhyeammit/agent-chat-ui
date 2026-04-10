@@ -1,0 +1,18 @@
+{
+    "display_name": "Weyland-Yutani (org 2000003)",
+    "user_id": "ripley@weyland-yutani.io",
+    "reference": "Alien",
+    "identity": {
+        "org_id": "2000003",
+        "type": "System",
+        "auth_type": "cert-auth",
+        "system": {
+            "cn": "c4e4196c-f212-4411-8010-8bd7a8e73a49",
+            "cert_type": "system"
+        },
+        "internal": {
+            "org_id": "2000003",
+            "auth_time": 6300
+        }
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "display_name": "TARS Logistics (org 1238740)",
+    "user_id": "cooper@tars-logistics.io",
+    "reference": "Interstellar",
+    "identity": {
+        "org_id": "1238740",
+        "type": "System",
+        "auth_type": "cert-auth",
+        "system": {
+            "cn": "eb1f1901-d380-4e45-b0a9-9a5ce8b1dfc7",
+            "cert_type": "system"
+        },
+        "internal": {"org_id": "1238740", "auth_time": 6300}
+    }
+}

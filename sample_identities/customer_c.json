@@ -1,0 +1,15 @@
+{
+    "display_name": "Cyberdyne Systems (org 5561073)",
+    "user_id": "ops@cyberdyne-systems.io",
+    "reference": "Terminator",
+    "identity": {
+        "org_id": "5561073",
+        "type": "System",
+        "auth_type": "cert-auth",
+        "system": {
+            "cn": "d4f8b23a-6c19-4d7e-b832-29e5f1a4c890",
+            "cert_type": "system"
+        },
+        "internal": {"org_id": "5561073", "auth_time": 6300}
+    }
+}

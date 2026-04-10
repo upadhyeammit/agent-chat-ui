@@ -1,0 +1,15 @@
+{
+    "display_name": "GLaDOS Labs (org 7783295)",
+    "user_id": "test-subject@glados-labs.io",
+    "reference": "Portal",
+    "identity": {
+        "org_id": "7783295",
+        "type": "System",
+        "auth_type": "cert-auth",
+        "system": {
+            "cn": "f6bad45c-8e3b-4f90-cb54-4b07f3c6ea72",
+            "cert_type": "system"
+        },
+        "internal": {"org_id": "7783295", "auth_time": 6300}
+    }
+}

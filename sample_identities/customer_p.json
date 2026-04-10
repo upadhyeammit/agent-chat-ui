@@ -1,0 +1,18 @@
+{
+    "display_name": "Black Mesa Research (org 2000006)",
+    "user_id": "freeman@black-mesa.io",
+    "reference": "Half-Life",
+    "identity": {
+        "org_id": "2000006",
+        "type": "System",
+        "auth_type": "cert-auth",
+        "system": {
+            "cn": "4bb960ca-951b-490e-9314-ca96326545bc",
+            "cert_type": "system"
+        },
+        "internal": {
+            "org_id": "2000006",
+            "auth_time": 6300
+        }
+    }
+}

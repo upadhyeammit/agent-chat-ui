@@ -1,0 +1,18 @@
+{
+    "display_name": "Tyrell Corporation (org 2000002)",
+    "user_id": "rachel@tyrell-corp.io",
+    "reference": "Blade Runner",
+    "identity": {
+        "org_id": "2000002",
+        "type": "System",
+        "auth_type": "cert-auth",
+        "system": {
+            "cn": "f794d2c9-5a4b-48d4-85d5-16c8848535c2",
+            "cert_type": "system"
+        },
+        "internal": {
+            "org_id": "2000002",
+            "auth_time": 6300
+        }
+    }
+}

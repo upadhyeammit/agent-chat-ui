@@ -1,0 +1,18 @@
+{
+    "display_name": "Monolith Expeditions (org 2000010)",
+    "user_id": "dave@monolith-tours.io",
+    "reference": "2001: A Space Odyssey",
+    "identity": {
+        "org_id": "2000010",
+        "type": "System",
+        "auth_type": "cert-auth",
+        "system": {
+            "cn": "60700f65-3fa6-4d30-81de-bb17cf2c2f02",
+            "cert_type": "system"
+        },
+        "internal": {
+            "org_id": "2000010",
+            "auth_time": 6300
+        }
+    }
+}

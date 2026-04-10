@@ -1,0 +1,15 @@
+{
+    "display_name": "Replicant Inc (org 1016528)",
+    "user_id": "deckard@replicant-inc.io",
+    "reference": "Blade Runner",
+    "identity": {
+        "org_id": "1016528",
+        "type": "System",
+        "auth_type": "cert-auth",
+        "system": {
+            "cn": "c9edf78f-b16e-4c23-fe87-7e3ac6f9bda5",
+            "cert_type": "system"
+        },
+        "internal": {"org_id": "1016528", "auth_time": 6300}
+    }
+}

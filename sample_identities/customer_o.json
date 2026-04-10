@@ -1,0 +1,18 @@
+{
+    "display_name": "Sirius Cybernetics Corp (org 2000005)",
+    "user_id": "marvin@sirius-cyber.io",
+    "reference": "The Hitchhiker's Guide to the Galaxy",
+    "identity": {
+        "org_id": "2000005",
+        "type": "System",
+        "auth_type": "cert-auth",
+        "system": {
+            "cn": "6d7830f3-430b-4cbb-89e3-f4cc889f1a16",
+            "cert_type": "system"
+        },
+        "internal": {
+            "org_id": "2000005",
+            "auth_time": 6300
+        }
+    }
+}

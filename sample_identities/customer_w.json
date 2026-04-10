@@ -1,0 +1,18 @@
+{
+    "display_name": "Vault-Tec Industries (org 2000013)",
+    "user_id": "overseer@vault-tec.io",
+    "reference": "Fallout",
+    "identity": {
+        "org_id": "2000013",
+        "type": "System",
+        "auth_type": "cert-auth",
+        "system": {
+            "cn": "51c7b0ce-a89d-4396-a6fb-2f0b89a1437f",
+            "cert_type": "system"
+        },
+        "internal": {
+            "org_id": "2000013",
+            "auth_time": 6300
+        }
+    }
+}

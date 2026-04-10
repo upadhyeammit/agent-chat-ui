@@ -1,0 +1,15 @@
+{
+    "display_name": "Ultron Corp (org 8894306)",
+    "user_id": "strings@ultron-corp.io",
+    "reference": "Avengers: Age of Ultron",
+    "identity": {
+        "org_id": "8894306",
+        "type": "System",
+        "auth_type": "cert-auth",
+        "system": {
+            "cn": "a7cbe56d-9f4c-4a01-dc65-5c18a4d7fb83",
+            "cert_type": "system"
+        },
+        "internal": {"org_id": "8894306", "auth_time": 6300}
+    }
+}
